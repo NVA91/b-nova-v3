@@ -19,7 +19,7 @@ httptools==0.7.1
 httpx==0.28.1
 idna==3.11
 iniconfig==2.3.0
-Mako==1.3.10
+Mako==1.3.11
 MarkupSafe==3.0.3
 mccabe==0.7.0
 mypy==1.19.1
